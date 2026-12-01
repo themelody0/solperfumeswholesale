@@ -125,3 +125,23 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .cartSku{display:table;margin:6px 0 3px;padding:2px 7px;border-radius:4px;border:1px solid #ceddd4;background:#edf3ef;color:#184d3f;font:600 12px/1.4 monospace;white-space:nowrap}
 .cartProductInfo small{font-size:12px}
 @media(max-width:700px){.cartProduct{gap:10px}.cartRow .cartThumbnail{width:60px;height:60px;flex-basis:60px}.cartName{font-size:14px}.cartRow .cartProductInfo small{font-size:12px;margin-top:4px}}
+
+/* Put browsing and stock selection ahead of promotional content. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.catalogIntro{margin:0 0 24px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.catalogIntro h1{font:600 29px/1.25 Georgia,serif;margin:0 0 5px}
+.catalogIntro p{font-size:14px;color:var(--muted);margin:0}
+.stockQuickFilters{display:grid;gap:6px}
+.stockQuickFilters button{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 10px;min-height:40px;font-size:12px;text-align:left;border:1px solid #a4b4ab;background:#fff;border-radius:6px}
+.stockQuickFilters button b{font-size:12px;min-width:24px;text-align:center;border-radius:4px;background:#edf1ef;padding:1px 4px}
+.stockQuickFilters button.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.stockQuickFilters button.active b{color:var(--accent);background:#fff}
+.stockQuickFilters button:hover:not(.active){background:#edf3ef;border-color:var(--accent)}
+.sortNotice{font-size:12px;color:var(--muted);margin:0 0 10px}
+@media(min-width:701px){.catalogContent .letters{top:86px}}
+@media(max-width:1023px){.stockQuickFilters{grid-template-columns:repeat(3,minmax(0,1fr))}.stockQuickFilters button{flex-direction:column;justify-content:center;text-align:center;gap:4px;padding:8px 5px;min-height:56px}.stockQuickFilters button span{font-size:12px;line-height:1.2}.stockQuickFilters button b{font-size:13px}.catalogIntro{margin-bottom:16px;padding-bottom:12px}.catalogIntro h1{font-size:25px}}
+@media(max-width:700px){
+ header{padding:10px 14px}.logo{font-size:26px;letter-spacing:4px;flex-shrink:0}.logo span{font-size:8px;line-height:1.5;letter-spacing:1.2px;white-space:nowrap}nav{gap:7px;min-width:0}
+ #cartButton{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:12px;padding:8px 10px;min-height:42px}#cartButton b{margin:0;padding:3px 6px}#language{min-width:40px;min-height:42px;font-size:12px}
+ main{margin-top:14px}.catalogIntro h1{font-size:23px}.catalogIntro p{font-size:12px}.catalogContent .tierInfo{padding:12px;margin-bottom:12px}.tierInfo strong{font-size:13px}.tierInfo p{font-size:12px;line-height:1.4;margin:4px 0 8px}.inventoryNotice{font-size:11px;margin:8px 0}.catalogContent .catalogHeading h2{font-size:18px;margin:8px 0}.catalogHeading span{font-size:12px}.catalogContent .letters{top:63px;padding:8px;margin-bottom:14px}.sortNotice{font-size:11px}
+}
