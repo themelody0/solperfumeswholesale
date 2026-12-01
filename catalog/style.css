@@ -61,3 +61,28 @@
 @media(min-width:1024px) and (max-width:1199px){.catalogLayout{grid-template-columns:200px minmax(0,1fr);gap:26px}.catalogContent .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:1023px){.catalogLayout{display:block}.catalogFilters{position:static;max-height:none;overflow:visible;border:0;padding:0;margin-bottom:16px}.filterHeading{margin-bottom:12px}.filterSection{border:0;margin:0;padding:0 0 12px}.filterSection h3,.inventoryFilter label{display:none}.catalogFilters .categories,.catalogFilters .brands{flex-direction:row;overflow-x:auto;gap:8px;align-items:center;padding-bottom:6px}.catalogFilters .categories button,.catalogFilters .brands button{white-space:nowrap;flex-shrink:0;border:1px solid var(--line);border-radius:24px;background:white;padding:8px 12px}.catalogFilters .categories button::before,.catalogFilters .brands button::before{display:none}.inventoryFilter select{width:auto;min-width:190px}.catalogContent .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.catalogContent .tools input{max-width:none}}
 @media(max-width:700px){.catalogContent .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.catalogContent .letters{top:75px}.catalogContent .tierInfo{padding:16px}.inventoryFilter select{width:100%}.catalogContent .tools{margin-bottom:14px}}
+
+/* Make purchasing actions distinct from information and inactive controls. */
+:root{--accent:#1e5a4c;--ink:#20262d;--line:#dce2df}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a66d1d;outline-offset:3px}
+.primary,#cartButton,.card .quantity button:not(:disabled){background:var(--accent);color:#fff;border:1px solid var(--accent);font-weight:700;box-shadow:0 2px 4px #142e2b18}
+.primary:hover,#cartButton:hover,.card .quantity button:not(:disabled):hover{background:#143e35;border-color:#143e35;box-shadow:0 3px 8px #142e2b2b}
+#cartButton{min-height:44px;padding:10px 15px}#cartButton b{background:#fff;color:var(--accent)}
+#language{min-height:44px;min-width:44px;border-color:#84998e;font-weight:600}
+.card .quantity{width:100%;gap:8px;margin-top:3px;align-items:stretch}
+.card .quantity input{height:44px;min-height:44px;width:58px;flex:0 0 58px;border-color:#a4b4ab;font-size:15px;padding:8px;text-align:center}
+.card .quantity button{height:44px;min-height:44px;flex:1;min-width:0;padding:8px 10px;font-size:14px;white-space:nowrap}
+.card .quantity button:disabled{background:#e8ebe9;color:#78827c;border:1px solid #d5dcd7;opacity:1;box-shadow:none}
+.card .quantity input:disabled{background:#f0f2f1;color:#89928d;border-color:#dce2de;opacity:1}
+.card .camera{top:8px;bottom:auto;right:8px;width:auto;height:34px;min-height:34px;display:flex;gap:5px;padding:5px 9px;font-size:12px;line-height:1;font-weight:600;color:var(--accent);background:#fff;border:1px solid #7b9588;box-shadow:0 2px 5px #142e2b18}
+.catalogFilters .categories button.active,.catalogFilters .brands button.active{background:var(--accent);color:#fff;font-weight:700}
+.catalogFilters .categories button.active::before{background:#fff}
+.catalogFilters .brands button.active::before{background:#fff;border-color:#fff;box-shadow:inset 0 0 0 3px var(--accent)}
+#resetFilters{min-height:36px;padding:7px 10px;border:1px solid #84998e;border-radius:5px;background:#fff;text-decoration:none;font-weight:600}
+#resetFilters:hover,#downloadQuote:hover,#clearCart:hover,#language:hover{background:#eaf1ed;border-color:var(--accent)}
+#cartModal .row>button{min-height:44px;padding:10px 16px;font-weight:600}
+#downloadQuote{border:1px solid var(--accent);color:var(--accent);background:#fff}
+#clearCart{border-color:#a4b4ab;background:#fff;color:#4d5b54}
+.letters a{border-color:#a4b4ab}.letters a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.catalogContent .tools input,.inventoryFilter select{border-color:#a4b4ab}
+@media(max-width:700px){.card .quantity{gap:6px}.card .quantity input{width:50px;flex-basis:50px}.card .quantity button{font-size:13px;padding:8px 6px}.catalogFilters .categories button,.catalogFilters .brands button{min-height:40px}.card .camera{font-size:11px;padding:5px 7px}#resetFilters{min-height:40px}}
