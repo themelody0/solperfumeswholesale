@@ -158,3 +158,13 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .arrivalTag.newStock{color:#1c5945;background:#e8f5ee;border-color:#bedecd}
 #photoArrivalTags:empty{display:none}#photoArrivalTags .arrivalTags{justify-content:center;margin:0}.cartProductInfo .arrivalTags{margin:4px 0}.cartProductInfo .arrivalTag{font-size:10px}
 @media(max-width:1023px){.arrivalFilter{padding-top:0}#recentFilter{min-height:42px;padding:8px 12px}}
+
+/* Concentration and version remain distinct from stock and arrival status. */
+.productTags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:7px 0 8px;min-width:0}
+.productTag{display:inline-block;max-width:100%;border:1px solid #c7d5d1;border-radius:5px;padding:3px 7px;font-size:12px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.concentrationTag{background:#e7f1ef;color:#174e47;border-color:#b8d3cc}
+.versionTag{background:#f2f4f6;color:#344454;border-color:#d5dde3}
+.pendingTag{background:#fff3d9;color:#79500b;border-color:#e5cb96}
+#photoArrivalTags>.productTags{justify-content:center;margin:0 12px 8px}
+.cartProductInfo .productTags{margin:6px 0}.cartProductInfo .productTag{font-size:12px}
+@media(max-width:700px){.productTags{gap:4px}.productTag{padding:3px 6px}}
