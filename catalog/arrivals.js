@@ -1,2 +1,2 @@
-// Flags are refreshed only when a new inventory snapshot is imported. No inventory unit counts.
-const ARRIVAL_INFO={"asOf":"2026-12-03","baselineCommit":"3877f13cbcd970ab3567b7c4c79bf0b7c04000b0","products":{"LA-1":{"newArrival":false,"newStock":true},"LA-2":{"newArrival":false,"newStock":true},"A57":{"newArrival":false,"newStock":true},"W2":{"newArrival":false,"newStock":true},"W13":{"newArrival":false,"newStock":true},"A86":{"newArrival":false,"newStock":true}}};
+// Catalogue replacement is not evidence of an inventory increase.
+const ARRIVAL_INFO={"asOf":"2026-12-05","products":{}};

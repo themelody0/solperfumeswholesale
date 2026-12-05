@@ -168,3 +168,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #photoArrivalTags>.productTags{justify-content:center;margin:0 12px 8px}
 .cartProductInfo .productTags{margin:6px 0}.cartProductInfo .productTag{font-size:12px}
 @media(max-width:700px){.productTags{gap:4px}.productTag{padding:3px 6px}}
+
+/* Warehouse thumbnails and full-scene enlargement; no reference-image overlays. */
+.card .photo img{object-fit:contain;background:#f2f2ef}.card .badge{max-width:100%;white-space:normal}.photoSquare{width:min(90vw,82vh);height:min(78vh,900px);aspect-ratio:auto}.photoSquare img{width:100%;height:100%;object-fit:contain}#cartStatus{white-space:normal;overflow-wrap:anywhere}#total{overflow-wrap:anywhere}.card .priceTiers strong{white-space:normal}
+
+#photoModal{width:min(94vw,900px);max-width:94vw;padding:20px;box-sizing:border-box}#photoModal .photoSquare{width:100%;height:min(65vh,900px)}#photoTitle{display:block;overflow-wrap:anywhere}
