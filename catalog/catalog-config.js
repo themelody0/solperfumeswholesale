@@ -1,2 +1,2 @@
-// Temporary user-authorized selectable catalogue; no invented inventory counts.
-const CATALOG_CONFIG={"version":"20261205-warehouse-v1","availabilityMode":"manual-selectable","updatedOn":"2026-12-05","photoSource":"warehouse","stockSyncEnabled":false};
+// User-authorized file snapshot. Quantity limits restored; automatic online-source publishing remains disabled.
+const CATALOG_CONFIG={"version":"20261205-warehouse-v1","availabilityMode":"stock-limited","updatedOn":"2026-12-08","photoSource":"warehouse","stockSyncEnabled":false,"inventoryVersion":"20261208-stock1204-v1","inventorySource":"user-file","inventoryAsOf":"2026-12-04","inventoryImportedOn":"2026-12-08"};
